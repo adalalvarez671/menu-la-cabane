@@ -1,0 +1,343 @@
+/* ── Reset ──────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:   #1B2A4A;
+  --navy-l: #2C3E6B;
+  --kraft:  #EFE2CB;
+  --kraft-d:#D4C4A0;
+  --cream:  #FAF6EE;
+  --gold:   #C4922A;
+  --gris:   #7A7060;
+  --verde:  #4A7C59;
+  --blanco: #FFFFFF;
+  --font-h: 'Caveat', cursive;
+  --font-b: 'Inter', sans-serif;
+}
+
+html { font-size: 16px; }
+
+body {
+  font-family: var(--font-b);
+  background: var(--kraft);
+  color: var(--navy);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { width: 100%; }
+
+/* ── App container ─────────────────────────── */
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 40px rgba(0,0,0,0.12);
+}
+
+/* ── Header ────────────────────────────────── */
+.header {
+  background: var(--kraft);
+  color: var(--navy);
+  text-align: center;
+  padding: 32px 20px 28px;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 2px solid var(--kraft-d);
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0; right: 0;
+  height: 20px;
+  background: var(--cream);
+  clip-path: ellipse(55% 100% at 50% 100%);
+}
+
+.header-logo {
+  font-size: 3.2rem;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.header-nombre {
+  font-family: var(--font-h);
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1;
+  color: var(--navy);
+}
+
+.header-slogan {
+  font-size: 0.78rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 4px;
+  font-weight: 700;
+}
+
+.header-ubicacion {
+  font-size: 0.8rem;
+  color: var(--gris);
+  margin-top: 3px;
+  letter-spacing: 1px;
+}
+
+.header-horarios {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-top: 14px;
+}
+
+.header-horario-item {
+  font-size: 0.72rem;
+  background: var(--navy);
+  color: var(--kraft);
+  border-radius: 20px;
+  padding: 5px 16px;
+  display: inline-block;
+  letter-spacing: 0.3px;
+  font-weight: 500;
+}
+
+/* ── Sticky nav ────────────────────────────── */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy);
+  box-shadow: 0 3px 12px rgba(27,42,74,0.25);
+}
+
+/* ── Categorias ────────────────────────────── */
+.categorias {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 0 4px;
+}
+.categorias::-webkit-scrollbar { display: none; }
+
+.cat-btn {
+  flex: 1;
+  min-width: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 6px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+  color: rgba(255,255,255,0.45);
+}
+
+.cat-btn.activa {
+  color: var(--blanco);
+  border-bottom-color: var(--gold);
+}
+
+.cat-emoji { font-size: 1.3rem; }
+.cat-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  font-family: var(--font-b);
+}
+
+/* ── Nota Tartine ──────────────────────────── */
+.nota-tartine {
+  background: var(--kraft);
+  border-left: 3px solid var(--gold);
+  margin: 12px 14px 4px;
+  padding: 8px 12px;
+  border-radius: 0 8px 8px 0;
+  font-size: 0.73rem;
+  color: var(--gris);
+  line-height: 1.4;
+}
+
+/* ── Subcategoría header ───────────────────── */
+.subcat-header {
+  font-family: var(--font-h);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 18px 16px 6px;
+  border-bottom: 2px solid var(--kraft-d);
+  margin-bottom: 2px;
+  background: var(--cream);
+}
+
+/* ── Grid ──────────────────────────────────── */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--kraft-d);
+  flex: 1;
+}
+
+/* ── Tarjeta ───────────────────────────────── */
+.tarjeta {
+  display: flex;
+  background: var(--cream);
+  overflow: hidden;
+  min-height: 100px;
+}
+
+.tarjeta-img-wrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 120px;
+  background: var(--kraft);
+}
+
+.tarjeta-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badges en la imagen */
+.badges {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.badge {
+  font-size: 0.58rem;
+  font-weight: 700;
+  padding: 3px 6px;
+  border-radius: 20px;
+  white-space: nowrap;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.badge-veg {
+  background: var(--verde);
+  color: var(--blanco);
+}
+
+.badge-temp {
+  background: var(--gold);
+  color: var(--blanco);
+}
+
+/* Info derecha */
+.tarjeta-info {
+  flex: 1;
+  padding: 11px 14px 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tarjeta-nombre {
+  font-family: var(--font-h);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.1;
+}
+
+.tarjeta-desc {
+  font-size: 0.76rem;
+  color: var(--gris);
+  line-height: 1.4;
+  flex: 1;
+}
+
+/* Precios */
+.tarjeta-precios {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 5px;
+}
+
+.precio-fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.precio-tam {
+  font-size: 0.72rem;
+  color: var(--gris);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-weight: 500;
+}
+
+.precio-monto {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.precio-unico {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* Precio tartine */
+.tartine-precio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 3px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--kraft-d);
+}
+
+.tartine-label {
+  font-size: 0.68rem;
+  color: var(--gris);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.tartine-monto {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold);
+}
+
+/* ── Footer ────────────────────────────────── */
+.footer {
+  text-align: center;
+  padding: 20px 16px;
+  background: var(--navy);
+  color: rgba(255,255,255,0.5);
+}
+
+.footer-logo {
+  font-family: var(--font-h);
+  font-size: 1.3rem;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 4px;
+}
+
+.footer p {
+  font-size: 0.72rem;
+  line-height: 1.6;
+}

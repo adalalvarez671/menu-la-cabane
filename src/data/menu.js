@@ -1,0 +1,375 @@
+// ─────────────────────────────────────────────────────────────────
+//  MENÚ LA CABANE — edita aquí precios, platillos e info
+// ─────────────────────────────────────────────────────────────────
+
+export const restaurante = {
+  nombre: "La Cabane",
+  slogan: "Pizza & Pasta",
+  ubicacion: "Holbox, Q.Roo",
+  nota: "Todos nuestros productos son frescos, mexicanos y hechos de forma artesanal. Nuestra panificación es elaborada a partir de masa madre.",
+  horario: "Todos los días  ·  12:00 – 23:00 h",
+};
+
+export const categorias = [
+  { id: "pizzas",   emoji: "🍕", label: "Pizzas"   },
+  { id: "pastas",   emoji: "🍝", label: "Pastas"   },
+  { id: "entradas", emoji: "🥗", label: "Entradas" },
+  { id: "postres",  emoji: "🍰", label: "Postres"  },
+  { id: "bebidas",  emoji: "🥤", label: "Bebidas"  },
+];
+
+// tartine: precio de la versión tartine (null = no disponible)
+// vegetariana: true/false
+// temporada: true = badge "En temporada"
+
+export const platillos = [
+
+  // ── PIZZAS & TARTINES ────────────────────────────────────────────
+  // Tartine = rebanada grande de pan casero de masa madre
+  //           servido con papas fritas y ensalada
+  {
+    id: 1, categoria: "pizzas",
+    nombre: "La Margarita",
+    descripcion: "Base tomate, mozzarella, albahaca, rociado con aceite de oliva",
+    precios: { Pizza: 220 },
+    tartine: null,
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 2, categoria: "pizzas",
+    nombre: "La Canadienne",
+    descripcion: "Base tomate, mozzarella, tomates en rodajas con ajo",
+    precios: { Pizza: 230 },
+    tartine: 195,
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 3, categoria: "pizzas",
+    nombre: "L'Americaine",
+    descripcion: "Base tomate, mozzarella y peperroni",
+    precios: { Pizza: 240 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 4, categoria: "pizzas",
+    nombre: "La Mexicaine",
+    descripcion: "Base tomate, mozzarella, chistorra, cebolla morada y rebanadas de jalapeño",
+    precios: { Pizza: 240 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 5, categoria: "pizzas",
+    nombre: "L'Italienne",
+    descripcion: "Base tomate, mozzarella, tomate cherry sazonado con pesto y nueces",
+    precios: { Pizza: 250 },
+    tartine: null,
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 6, categoria: "pizzas",
+    nombre: "L'Hawaienne",
+    descripcion: "Base tomate, mozzarella, jamón blanco y trocitos de piña",
+    precios: { Pizza: 250 },
+    tartine: 195,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 7, categoria: "pizzas",
+    nombre: "La New-Yorkaise",
+    descripcion: "Base tomate, mozzarella, pepperoni, champiñones y pimiento verde",
+    precios: { Pizza: 255 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 8, categoria: "pizzas",
+    nombre: "La Japonaise",
+    descripcion: "Pollo teriyaki con jengibre, mozzarella, cebolla morada, zucchini, espolvoreado de semillas de ajonjolí",
+    precios: { Pizza: 255 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 9, categoria: "pizzas",
+    nombre: "L'Argentine",
+    descripcion: "Base crema, mozzarella, chorizo argentino y cebolla salteada",
+    precios: { Pizza: 255 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 10, categoria: "pizzas",
+    nombre: "La Yucateca",
+    descripcion: "Base tomate, mozzarella, puerco marinado cocinado lentamente al horno de leña, cebolla morada",
+    precios: { Pizza: 260 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 11, categoria: "pizzas",
+    nombre: "La Suisse",
+    descripcion: "Mozzarella, Monterey Jack, Gorgonzola y queso raclette",
+    precios: { Pizza: 310 },
+    tartine: 230,
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 12, categoria: "pizzas",
+    nombre: "La Montagnarde",
+    descripcion: "Base crema, mozzarella, queso raclette, tocino y papas finamente cortadas",
+    precios: { Pizza: 310 },
+    tartine: null,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 13, categoria: "pizzas",
+    nombre: "L'Espagnol",
+    descripcion: "Base tomate, mozzarella, jamón serrano, rucula con escamas de queso emilgrana",
+    precios: { Pizza: 320 },
+    tartine: 215,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 14, categoria: "pizzas",
+    nombre: "La Mariniere",
+    descripcion: "Base crema, mozzarella, camarones flambeados al ron, rociado con persillade (mantequilla, ajo y perejil)",
+    precios: { Pizza: 320 },
+    tartine: 215,
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 15, categoria: "pizzas",
+    nombre: "La Holboxeña",
+    descripcion: "Base crema, langosta asada a la plancha sazonada con persillade (mantequilla, ajo y perejil)",
+    precios: { Pizza: 750 },
+    tartine: null,
+    vegetariana: false, temporada: true, imagen: null,
+  },
+
+  // ── PASTAS ───────────────────────────────────────────────────────
+  {
+    id: 20, categoria: "pastas",
+    nombre: "Spaghetti Marinara",
+    descripcion: "Salsa de tomate cocinada a fuego lento con ajo y orégano",
+    precios: { Porción: 215 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 21, categoria: "pastas",
+    nombre: "Spaghetti Bolognese",
+    descripcion: "Salsa de tomate cocinada lentamente con carne molida, ajo, apio, zanahoria y cebolla",
+    precios: { Porción: 250 },
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 22, categoria: "pastas",
+    nombre: "Fetuccini Alfredo",
+    descripcion: "Salsa blanca cocinada con ajo, vino blanco y queso parmigiano",
+    precios: { Porción: 215 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 23, categoria: "pastas",
+    nombre: "Fetuccini Alfredo con Tocino",
+    descripcion: "Salsa blanca cocinada con ajo, vino blanco, queso parmigiano y tocino",
+    precios: { Porción: 250 },
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 24, categoria: "pastas",
+    nombre: "Fetuccini Alfredo con Camarones",
+    descripcion: "Salsa blanca cocinada con ajo, vino blanco, queso parmigiano y camarones",
+    precios: { Porción: 280 },
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 25, categoria: "pastas",
+    nombre: "Fetuccini Rosado",
+    descripcion: "Mezcla de salsa de tomate y salsa blanca",
+    precios: { Porción: 215 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 26, categoria: "pastas",
+    nombre: "Ravioli de Carne",
+    descripcion: "Salsa blanca cocinada con ajo, vino blanco y queso parmigiano",
+    precios: { Porción: 270 },
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 27, categoria: "pastas",
+    nombre: "Ravioli de Ricotta y Espinaca",
+    descripcion: "Salsa de tomate cocinada a fuego lento con ajo y orégano",
+    precios: { Porción: 270 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+
+  // ── ENTRADAS ─────────────────────────────────────────────────────
+  {
+    id: 30, categoria: "entradas",
+    nombre: "Hummus & Rillettes de Atún",
+    descripcion: "Hummus de garbanzo, hummus de remolacha y rillettes de atún — para dos personas",
+    precios: { Porción: 150 },
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 31, categoria: "entradas",
+    nombre: "Guacamole",
+    descripcion: "Aguacate machacado con tomate y cebolla, sazonado con limón, sal y pimienta",
+    precios: { Porción: 120 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 32, categoria: "entradas",
+    nombre: "Bruschetta",
+    descripcion: "Pan tostado con ajo, rodajas de tomate, albahaca, rociado con aceite de oliva",
+    precios: { Porción: 100 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 33, categoria: "entradas",
+    nombre: "Papas Fritas",
+    descripcion: "Papas fritas crujientes",
+    precios: { Porción: 100 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 34, categoria: "entradas", subcategoria: "Ensaladas",
+    nombre: "Ensalada Grecque",
+    descripcion: "Lechuga, tomates, pepinos, aceitunas negras, cebolla morada, feta con salsa de yogurt y limón",
+    precios: { Porción: 170 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 35, categoria: "entradas", subcategoria: "Ensaladas",
+    nombre: "Ensalada César",
+    descripcion: "Colchón de lechuga, salsa césar, escamas de parmigiano, tocino, crotones y aceite de oliva",
+    precios: { Porción: 170 },
+    vegetariana: false, temporada: false, imagen: null,
+  },
+  {
+    id: 36, categoria: "entradas", subcategoria: "Ensaladas",
+    nombre: "Ensalada Tropical",
+    descripcion: "Mango, aguacate, apio, aceitunas verdes, brotes de alfalfa, nueces y lechuga con aceite de oliva",
+    precios: { Porción: 170 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+
+  // ── POSTRES ──────────────────────────────────────────────────────
+  {
+    id: 60, categoria: "postres",
+    nombre: "Tarta de Queso con Fresas",
+    descripcion: "Tarta artesanal de queso crema con coulis de fresas frescas",
+    precios: { Porción: 125 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 61, categoria: "postres",
+    nombre: "Pan de Zanahoria",
+    descripcion: "Pan esponjoso de zanahoria con betún de queso crema",
+    precios: { Porción: 125 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 62, categoria: "postres",
+    nombre: "Merengue con Galleta y Nuez",
+    descripcion: "Merengue horneado sobre base de galleta con nueces",
+    precios: { Porción: 125 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+
+  // ── BEBIDAS ──────────────────────────────────────────────────────
+  {
+    id: 70, categoria: "bebidas", subcategoria: "Aguas Frescas",
+    nombre: "Limonada",
+    descripcion: "Limonada natural 300 ml",
+    precios: { Vaso: 40 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 71, categoria: "bebidas", subcategoria: "Aguas Frescas",
+    nombre: "Agua de Pepino con Limón",
+    descripcion: "300 ml",
+    precios: { Vaso: 45 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 72, categoria: "bebidas", subcategoria: "Aguas Frescas",
+    nombre: "Agua de Maracuyá",
+    descripcion: "300 ml",
+    precios: { Vaso: 45 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 73, categoria: "bebidas", subcategoria: "Aguas Frescas",
+    nombre: "Agua de Piña",
+    descripcion: "300 ml",
+    precios: { Vaso: 45 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 74, categoria: "bebidas", subcategoria: "Aguas Frescas",
+    nombre: "Agua de Jamaica",
+    descripcion: "300 ml",
+    precios: { Vaso: 45 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 75, categoria: "bebidas", subcategoria: "Refrescos y Agua",
+    nombre: "Coca-Cola / Sprite",
+    descripcion: "Lata 355 ml",
+    precios: { Lata: 40 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 76, categoria: "bebidas", subcategoria: "Refrescos y Agua",
+    nombre: "Agua Embotellada Grande",
+    descripcion: "1.2 litros",
+    precios: { Botella: 60 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 77, categoria: "bebidas", subcategoria: "Refrescos y Agua",
+    nombre: "Agua Embotellada Chica",
+    descripcion: "600 ml",
+    precios: { Botella: 40 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 78, categoria: "bebidas", subcategoria: "Café",
+    nombre: "Espresso",
+    descripcion: "Café espresso simple",
+    precios: { Taza: 35 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 79, categoria: "bebidas", subcategoria: "Café",
+    nombre: "Café Americano / Té",
+    descripcion: "",
+    precios: { Taza: 50 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 80, categoria: "bebidas", subcategoria: "Café",
+    nombre: "Cappuccino",
+    descripcion: "Espresso con leche espumada",
+    precios: { Taza: 65 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 81, categoria: "bebidas", subcategoria: "Café",
+    nombre: "Latte",
+    descripcion: "Espresso con leche vaporizada",
+    precios: { Taza: 60 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+  {
+    id: 82, categoria: "bebidas", subcategoria: "Café",
+    nombre: "Mochaccino",
+    descripcion: "Espresso con chocolate y leche",
+    precios: { Taza: 70 },
+    vegetariana: true, temporada: false, imagen: null,
+  },
+];
